@@ -1,0 +1,124 @@
+* {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    background: linear-gradient(rgb(142, 191, 224), rgb(61, 127, 212), rgb(17, 17, 85));
+}
+
+.panel-lateral {
+    width: 70px;
+    background: white;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+.menu-lateral {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    margin-top: 50px;
+}
+.contenido {
+    flex: 1;
+    padding: 40px;
+}
+.cabecera-dashboard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.buscador input {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    background: white;
+    width: 300px;
+}
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.grafico {
+    margin-top: 35px;
+}
+.barras {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    height: 150px;
+    background:rgba(255, 255, 255, 0.199);
+}
+.barra {
+    width: 20px;
+    background:blue;
+    border-radius: 5px;
+}
+.historial {
+    margin-top: 40px;
+}
+.registro {
+    display: flex;
+    align-items: center;
+    background:white;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.usuario {
+    width: 40px;
+    height: 40px;
+    background: skyblue ;
+    border-radius: 50%;
+}
+.detalle {
+    flex: 1;
+    margin-left: 10px;
+}
+.monto { font-weight: bold; }
+.estado { color: green; }
+
+.panel-derecho {
+    width: 320px;
+    padding: 30px;
+    background: linear-gradient(rgb(116, 185, 212),blue,rgb(113, 113, 250));
+}
+
+.tarjeta-banco {
+    background: linear-gradient(rgb(49, 44, 44),black);
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    height: 150px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.panel-secundario {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    height: 400px;
+}
+.panel-secundario ul {
+    list-style: none;
+    padding-left: 10px;
+}
+.panel-secundario li {
+    margin-bottom: 8px;
+}
